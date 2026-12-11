@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>شونق × بونق — SXB | موقع المعجبين</title>
+<meta name="description" content="موقع معجبين غير رسمي عن شونق اكس بونق (SXB): يوتيوبر وستريمر سعودي، مسيرته وجوائزه ومحتواه وحساباته.">
+<meta name="theme-color" content="#07070a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/sections.css">
+</head>
+<body class="is-loading">
+
+<div id="loader" aria-hidden="true">
+  <div class="ld-tag">SXB</div>
+  <div class="ld-num"><span id="ldNum">0</span><small>%</small></div>
+  <div class="ld-bar"><i id="ldBar"></i></div>
+</div>
+
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="top" id="top">
+  <a class="logo" href="#home" aria-label="الرئيسية"><span class="logo-mark">S</span><b>SXB</b></a>
+  <nav class="nav" id="nav">
+    <a href="#story">من هو</a>
+    <a href="#content">المحتوى</a>
+    <a href="#journey">المسيرة</a>
+    <a href="#awards">الجوائز</a>
+    <a href="#code">الكود</a>
+    <a href="#links">الحسابات</a>
+  </nav>
+  <button class="pill pill-lime" id="copyTop" type="button">كود SXB <i>نسخ</i></button>
+  <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false"><span></span><span></span></button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <p class="eyebrow"><i class="dot"></i> يوتيوبر وستريمر سعودي</p>
+  <h1 class="hero-title">
+    <span class="line"><span class="w">شونق</span></span>
+    <span class="line"><span class="x">×</span><span class="w outline">بونق</span></span>
+  </h1>
+  <p class="hero-sub">من ألعاب فورتنايت إلى أكثر من <b>٢٤ مليون</b> مشترك. قصة صانع محتوى بدأ بالضحك والتحدي، وصار اسماً يعرفه كل لاعب عربي.</p>
+  <div class="cta">
+    <a class="btn btn-lime" href="https://www.youtube.com/@SHoNgxxBoNg" target="_blank" rel="noopener">شاهد القناة ↗</a>
+    <a class="btn btn-ghost" href="https://kick.com/sxb" target="_blank" rel="noopener"><i class="live"></i> البث على Kick</a>
+  </div>
+  <div class="scroll-hint"><span></span> اسحب للأسفل</div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="marquee"></div></div>
+
+<section class="stats" id="stats"><div class="wrap grid-stats" id="statsGrid"></div></section>
+
+<section class="story" id="story">
+  <div class="wrap two">
+    <div class="rv">
+      <p class="eyebrow"><i class="dot"></i> من هو</p>
+      <h2 class="h2">اسم غريب،<br><em>وحكاية كبيرة.</em></h2>
+    </div>
+    <div class="rv story-body">
+      <p>شونق بونق، أو <b>شونق اكس بونق</b>، هو الاسم المستعار لأحمد القحطاني، صانع محتوى سعودي من منطقة عسير. اشتهر بقناته على يوتيوب المتخصصة في ألعاب الفيديو، وخصوصاً فورتنايت.</p>
+      <p>في مقابلة قديمة قال إنه اختار الاسم من دون أن يكون له أي معنى عنده. ومع الوقت صار الاسم نفسه علامة، ثم أغنية يرددها المتابعون، ثم فريق إنتاج كامل خلف التحديات والسلاسل.</p>
+      <p class="note">ينتمي إلى فريق POWR للرياضات الإلكترونية، وكوده في متجر فورتنايت <b>SXB</b>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="content" id="content">
+  <div class="wrap">
+    <div class="sec-head rv"><p class="eyebrow"><i class="dot"></i> المحتوى</p><h2 class="h2">تحديات، مغامرات،<br><em>وبث لا ينتهي.</em></h2></div>
+    <div class="cards" id="cards"></div>
+  </div>
+</section>
+
+<section class="journey" id="journey">
+  <div class="wrap">
+    <div class="sec-head rv"><p class="eyebrow"><i class="dot"></i> المسيرة</p><h2 class="h2">من لاعب إلى<br><em>ظاهرة.</em></h2></div>
+    <ol class="tl" id="timeline"></ol>
+  </div>
+</section>
+
+<section class="awards" id="awards">
+  <div class="wrap">
+    <div class="sec-head rv"><p class="eyebrow"><i class="dot"></i> الجوائز</p><h2 class="h2">كؤوس على الرف،<br><em>وجمهور خلفها.</em></h2></div>
+    <div class="aw-grid" id="awGrid"></div>
+  </div>
+</section>
+
+<section class="code" id="code">
+  <div class="wrap code-box rv">
+    <p class="eyebrow"><i class="dot"></i> كود الكريتور</p>
+    <button class="code-big" id="codeBig" type="button" aria-label="انسخ الكود SXB">SXB</button>
+    <p class="code-sub">استخدم الكود في متجر العناصر بفورتنايت لدعمه. اضغط على الكود لنسخه.</p>
+    <span class="toast" id="toast" role="status">تم النسخ ✓</span>
+  </div>
+</section>
+
+<section class="links" id="links">
+  <div class="wrap">
+    <div class="sec-head rv"><p class="eyebrow"><i class="dot"></i> الحسابات</p><h2 class="h2">تابعه<br><em>في كل مكان.</em></h2></div>
+    <div class="lk-grid" id="lkGrid"></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-big">شونق × بونق</div>
+    <div class="foot-row">
+      <p>للإعلانات والتعاون الرسمي: <a href="mailto:SXB@powr.sa">SXB@powr.sa</a></p>
+      <p class="disc">موقع معجبين غير رسمي، وليس تابعاً لشونق اكس بونق ولا لفريق POWR. الأرقام مأخوذة من صفحات حساباته العامة وقت بناء الموقع وقد تتغير.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/bg.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
