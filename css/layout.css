@@ -31,7 +31,8 @@ body.ready .hero-title .w,body.ready .hero-title .x{animation-play-state:running
 .scroll-hint span{width:1.5px;height:38px;background:linear-gradient(var(--lime),transparent);animation:drip 1.8s infinite}
 @keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
 
-.marquee{overflow:hidden;background:var(--lime);color:#000;transform:rotate(-1.6deg) scale(1.03);padding:14px 0;border-block:2px solid #000;direction:ltr}
+.mq-wrap{overflow:hidden;padding:26px 0;width:100%}
+.marquee{overflow:hidden;background:var(--lime);color:#000;transform:rotate(-1.6deg) scale(1.06);padding:14px 0;border-block:2px solid #000;direction:ltr}
 .track{display:flex;width:max-content;animation:mq 28s linear infinite}
 .track span{font-family:var(--f-disp);font-size:clamp(26px,4vw,44px);white-space:nowrap;padding-inline:26px;display:inline-flex;align-items:center;gap:52px}
 .track span::after{content:"✦";font-size:.6em}
